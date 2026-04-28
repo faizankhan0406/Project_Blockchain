@@ -1,0 +1,29 @@
+{
+  "players": [
+    "0x1111111111111111111111111111111111111111",
+    "0x2222222222222222222222222222222222222222",
+    "0x3333333333333333333333333333333333333333",
+    "0x4444444444444444444444444444444444444444",
+    "0x5555555555555555555555555555555555555555",
+    "0x6666666666666666666666666666666666666666",
+    "0x7777777777777777777777777777777777777777",
+    "0x8888888888888888888888888888888888888888",
+    "0x9999999999999999999999999999999999999999",
+    "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "0xbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "0xcccccccccccccccccccccccccccccccccccccccc",
+    "0xdddddddddddddddddddddddddddddddddddddddd",
+    "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "0xffffffffffffffffffffffffffffffffffffffff",
+    "0x1234567890123456789012345678901234567890",
+    "0xabcdefabcdefabcdefabcdefabcdefabcdefabcd",
+    "0x9876543210987654321098765432109876543210",
+    "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa0001",
+    "0xbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb0002",
+    "0xcccccccccccccccccccccccccccccccccccc0003",
+    "0xdddddddddddddddddddddddddddddddddddd0004",
+    "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee0005",
+    "0xfffffffffffffffffffffffffffffffffff0006"
+  ],
+  "winner": ""
+}
